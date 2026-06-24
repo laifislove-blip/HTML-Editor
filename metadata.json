@@ -1,0 +1,6 @@
+{
+  "name": "HTML & CSS Live Sandbox",
+  "description": "HTML과 내장 CSS 코드를 단일 에디터에 통합하여 실시간으로 시각 결과를 확인하는 샌드박스입니다. 결과 화면 속 요소 클릭 시 해당 코드 위치로 매핑해 주는 라이브 인스펙터 기능이 들어있습니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
